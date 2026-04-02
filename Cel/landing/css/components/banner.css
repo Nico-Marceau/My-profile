@@ -1,0 +1,37 @@
+.banner {
+	background-color: #2a2218;
+	background-image:
+		linear-gradient(180deg, rgba(35, 28, 20, 0.9) 0%, rgba(55, 42, 28, 0.78) 45%, rgba(30, 24, 16, 0.92) 100%),
+		linear-gradient(125deg, rgba(196, 92, 62, 0.25) 0%, transparent 55%),
+		url("https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=2000&q=80");
+	color: #fdf9f3;
+	padding: 152px 0 140px;
+	background-size: cover;
+	background-position: center 40%;
+	text-align: center;
+	text-shadow: 0 2px 20px rgba(12, 10, 8, 0.65);
+}
+
+.banner h1 {
+	font-family: 'Libre Baskerville', serif;
+	font-size: clamp(2.65rem, 6vw, 4.35rem);
+	font-weight: 700;
+	margin-bottom: 18px;
+	letter-spacing: 0.01em;
+	line-height: 1.12;
+}
+
+.banner h2 {
+	font-family: 'Source Sans 3', sans-serif;
+	font-size: clamp(1rem, 2vw, 1.25rem);
+	font-weight: 300;
+	font-style: normal;
+	color: rgba(253, 249, 243, 0.94);
+	margin-bottom: 40px;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	max-width: 40em;
+	margin-left: auto;
+	margin-right: auto;
+	line-height: 1.7;
+}

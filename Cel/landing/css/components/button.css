@@ -1,0 +1,26 @@
+.btn-blue {
+	background-color: #a34a2f;
+	background-image: linear-gradient(180deg, #c45c3e 0%, #8b3d28 100%);
+	padding: 16px 36px;
+	border-radius: 8px;
+	color: #fffefb;
+	font-family: 'Source Sans 3', sans-serif;
+	font-size: 0.875rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.16em;
+	transition: 0.35s;
+	box-shadow:
+		0 5px 20px rgba(139, 61, 40, 0.42),
+		0 1px 0 rgba(255, 255, 255, 0.2) inset;
+	border: 1px solid rgba(255, 220, 180, 0.45);
+}
+
+.btn-blue:hover {
+	background-color: #7a3825;
+	background-image: linear-gradient(180deg, #a34a2f 0%, #6b3020 100%);
+	color: #fff;
+	box-shadow:
+		0 8px 26px rgba(100, 45, 28, 0.48),
+		0 1px 0 rgba(255, 255, 255, 0.15) inset;
+}
